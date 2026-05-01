@@ -1,0 +1,12 @@
+{
+  "crons": [
+    {
+      "path": "/api/cron/renew-gmail-watch",
+      "schedule": "0 7 * * *"
+    },
+    {
+      "path": "/api/gmail/check-new",
+      "schedule": "30 7 * * *"
+    }
+  ]
+}

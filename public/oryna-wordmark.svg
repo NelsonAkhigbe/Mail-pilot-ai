@@ -1,0 +1,18 @@
+<svg width="860" height="220" viewBox="0 0 860 220" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <g transform="translate(20 34) scale(.28)">
+    <path d="M207 151c30-30 76-35 111-16-48 4-85 42-88 90-25-21-34-50-23-74Z" fill="url(#a)"/>
+    <path d="M337 151c30 30 35 76 16 111-4-48-42-85-90-88 21-25 50-34 74-23Z" fill="url(#b)"/>
+    <path d="M337 305c-30 30-76 35-111 16 48-4 85-42 88-90 25 21 34 50 23 74Z" fill="url(#c)"/>
+    <path d="M183 305c-30-30-35-76-16-111 4 48 42 85 90 88-21 25-50 34-74 23Z" fill="url(#d)"/>
+  </g>
+  <text x="165" y="116" font-family="Inter, Arial, sans-serif" font-size="82" font-weight="800" letter-spacing="-2" fill="#061A50">Oryna</text>
+  <text x="400" y="116" font-family="Inter, Arial, sans-serif" font-size="82" font-weight="800" letter-spacing="-2" fill="#19A8F5">Reply</text>
+  <text x="171" y="164" font-family="Inter, Arial, sans-serif" font-size="22" font-weight="500" letter-spacing="2.5" fill="#8592A8">BY</text>
+  <text x="225" y="164" font-family="Inter, Arial, sans-serif" font-size="24" font-weight="700" letter-spacing="8" fill="#061A50">ORYNA DIGITAL</text>
+  <defs>
+    <linearGradient id="a" x1="206" y1="128" x2="281" y2="224" gradientUnits="userSpaceOnUse"><stop stop-color="#78E8FF"/><stop offset="1" stop-color="#0569FF"/></linearGradient>
+    <linearGradient id="b" x1="296" y1="124" x2="354" y2="263" gradientUnits="userSpaceOnUse"><stop stop-color="#72E6F7"/><stop offset="1" stop-color="#0575FF"/></linearGradient>
+    <linearGradient id="c" x1="337" y1="329" x2="232" y2="229" gradientUnits="userSpaceOnUse"><stop stop-color="#0E67FF"/><stop offset="1" stop-color="#20C5F4"/></linearGradient>
+    <linearGradient id="d" x1="155" y1="194" x2="252" y2="322" gradientUnits="userSpaceOnUse"><stop stop-color="#5DE2F7"/><stop offset="1" stop-color="#028AFF"/></linearGradient>
+  </defs>
+</svg>
